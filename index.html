@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173f35">
+  <title>CreaLink — Creator partnerships, made clear</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="brand" href="#"><span class="brand-mark">C</span><span>CreaLink</span></a>
+    <p class="nav-label">WORKSPACE</p>
+    <nav>
+      <button class="nav-item active" data-view="dashboard">▦ <span>Overview</span></button>
+      <button class="nav-item" data-view="deals">◇ <span>Collaborations</span></button>
+      <button class="nav-item" data-view="discover">⌕ <span>Discover creators</span></button>
+      <button class="nav-item" data-view="analytics">▥ <span>Analytics</span></button>
+    </nav>
+    <div class="sidebar-bottom"><span class="avatar">S</span><span><b>Workspace</b><small>Free plan</small></span></div>
+  </aside>
+  <main class="main">
+    <header class="topbar"><div><span class="eyebrow">CREATOR PARTNERSHIPS</span><h1 id="page-title">Overview</h1></div><button class="theme-toggle" id="theme-toggle">◐ Theme</button></header>
+    <section id="dashboard" class="view">
+      <div class="welcome"><div><span class="eyebrow light">YOUR PARTNERSHIP SPACE</span><h2>Good work starts<br>with a clear agreement.</h2><p>Bring your brand collaborations together, from first idea to final delivery.</p><button class="button button-light" data-action="new-deal">＋ Create a deal</button></div><div class="welcome-art">C<span>↗</span></div></div>
+      <div class="section-heading"><div><h2>Your workspace</h2><p>A quick look at your collaboration activity.</p></div></div>
+      <div class="stats"><article class="stat"><span>ACTIVE DEALS</span><strong id="active-count">0</strong><small>In progress</small></article><article class="stat"><span>AWAITING REVIEW</span><strong id="review-count">0</strong><small>Needs attention</small></article><article class="stat"><span>COMPLETED</span><strong id="completed-count">0</strong><small>Finished collaborations</small></article></div>
+      <div class="section-heading"><div><h2>Recent collaborations</h2><p>Your latest deal cards appear here.</p></div><button class="text-button" data-view="deals">View all →</button></div>
+      <div id="recent-deals" class="deal-list empty-state">No collaborations yet. Create your first deal to get started.</div>
+    </section>
+    <section id="deals" class="view hidden">
+      <div class="section-heading"><div><h2>Collaborations</h2><p>Keep expectations, deliverables and timelines in one place.</p></div><button class="button" data-action="new-deal">＋ New collaboration</button></div>
+      <div id="all-deals" class="deal-list empty-state">No deals yet. Create one to see it here.</div>
+    </section>
+    <section id="discover" class="view hidden">
+      <div class="section-heading"><div><h2>Discover creators</h2><p>A placeholder directory for your future creator marketplace.</p></div></div>
+      <div class="notice"><b>Creator discovery is a planned feature.</b><p>Connect a real creator database before displaying profiles or contact details. The sample cards below are illustrative only.</p></div>
+      <div class="creator-grid"><article class="creator-card"><span class="creator-avatar">A</span><h3>Ama Creates</h3><p>Lifestyle · Accra</p><span class="tag">Illustrative profile</span></article><article class="creator-card"><span class="creator-avatar">K</span><h3>Kojo Visuals</h3><p>Photography · Kumasi</p><span class="tag">Illustrative profile</span></article><article class="creator-card"><span class="creator-avatar">E</span><h3>Ella Styles</h3><p>Fashion · Accra</p><span class="tag">Illustrative profile</span></article></div>
+    </section>
+    <section id="analytics" class="view hidden">
+      <div class="section-heading"><div><h2>Analytics</h2><p>A simple overview based on deals saved in this browser.</p></div></div>
+      <div class="stats"><article class="stat"><span>TOTAL DEALS</span><strong id="total-count">0</strong><small>Saved on this device</small></article><article class="stat"><span>COMPLETED</span><strong id="analytics-completed">0</strong><small>Marked completed</small></article><article class="stat"><span>IN PROGRESS</span><strong id="analytics-active">0</strong><small>Active or under review</small></article></div>
+      <div class="notice">These figures are calculated from your locally saved prototype data. They are not market or campaign-performance statistics.</div>
+    </section>
+  </main>
+  <dialog id="deal-dialog">
+    <form id="deal-form">
+      <div class="dialog-head"><div><span class="eyebrow">NEW COLLABORATION</span><h2>Create a deal card</h2></div><button type="button" class="close" id="close-dialog">×</button></div>
+      <label>Brand or business<input name="brand" required placeholder="e.g. Acity Apparel"></label>
+      <label>Creator name<input name="creator" required placeholder="e.g. Ama Creates"></label>
+      <label>Campaign<input name="campaign" placeholder="e.g. December product feature"></label>
+      <label>Deliverables<textarea name="deliverables" required placeholder="What will the creator produce?"></textarea></label>
+      <div class="form-row"><label>Compensation<input name="payment" placeholder="e.g. GHS 500"></label><label>Delivery deadline<input name="deadline" type="date"></label></div>
+      <label>Payment timing<input name="paymentTiming" placeholder="e.g. 50% upfront, 50% on delivery"></label>
+      <label>Content usage<textarea name="usage" placeholder="Where and for how long can the content be used?"></textarea></label>
+      <button class="button full" type="submit">Save collaboration</button>
+      <p class="form-note">Demo only: saving stores this deal in this browser. It does not create a legal contract or capture signatures.</p>
+    </form>
+  </dialog>
+  <script src="app.js"></script>
+</body>
+</html>
